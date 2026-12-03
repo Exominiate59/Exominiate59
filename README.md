@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Open_to-Internship_2027-2ea44f?style=for-the-badge" alt="Open to internship"/>
 </p>
 <hr/>
-### 👨‍💻 About me
+<h3>👨‍💻 About me</h3>
  
 - 🛠️ I build **full-stack web apps** with React/TypeScript, FastAPI and Node.js, with security in mind from day one
 - 🔐 I'm into **offensive security**: Active Directory audits, web pentesting, binary exploitation, CTFs
@@ -16,7 +16,7 @@
 - 🏆 Best pitch award at Epitech Lille with **Signa**, a real-time sign language translation app
 - 🏍️ Outside of code: homelab, home automation and WWII history
 <hr/>
-### 🚀 Featured projects
+<h3>🚀 Featured projects</h3>
  
 | Project | Stack | Description |
 |:--|:--|:--|
@@ -28,7 +28,7 @@
 | 💥 **[Unfold](#)** | ![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black) | Security audit of a fictional company (ECorp): exploiting memory corruption bugs in C binaries and network services to capture flags |
  
 <hr/>
-### 🛠️ Tech stack
+<h3>🛠️ Tech stack</h3>
  
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,c,cpp,swift,bash&perline=7" /><br/>
