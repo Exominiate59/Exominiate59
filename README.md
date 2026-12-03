@@ -1,6 +1,6 @@
 # Hi, I'm Antoine 👋
  
-**Epitech Lille student (3rd year) — Full-stack development & cybersecurity**
+**Epitech Lille student (3rd year) - Full-stack development & cybersecurity**
  
 I build web apps with React/TypeScript, FastAPI and Node.js, with security in mind from the start (OAuth/JWT, OWASP, encrypted data). I also do offensive security: CTFs, Active Directory audits, web pentesting.
  
