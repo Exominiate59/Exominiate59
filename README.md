@@ -20,8 +20,8 @@
  
 | Project | Stack | Description |
 |:--|:--|:--|
-| 📊 **[Dashboard](#)** | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) | Widget web app with OAuth authentication, REST API and CI |
-| 🎮 **[Zappy](#)** | ![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black) | Multiplayer network game: multi-client server, graphical client and autonomous AI players |
+| 📊 **[Dashboard](https://github.com/Exominiate59/Dashboard)** | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) | Widget web app with OAuth authentication, REST API and CI |
+| 🎮 **[Zappy](https://github.com/Exominiate59/Zappy)** | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![SFML](https://img.shields.io/badge/-SFML-8CC445?logo=sfml&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) | Multiplayer network game: multi-client server, graphical client and autonomous AI players |
 | 📁 **[MyFTP](#)** | ![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black) | Multi-client FTP server (RFC 959), active and passive modes |
 | 🐕 **[BloodHound](#)** | ![Active Directory](https://img.shields.io/badge/-Active_Directory-0078D4?logo=windows&logoColor=white) | Active Directory security audit: attack paths, privilege escalation, pentest report |
 | 🧃 **[Hack&Juice](#)** | ![OWASP](https://img.shields.io/badge/-OWASP-000000?logo=owasp&logoColor=white) ![Burp](https://img.shields.io/badge/-Burp_Suite-FF6633?logo=burpsuite&logoColor=white) | Web pentest of OWASP Juice Shop: exploiting OWASP Top 10 vulnerabilities |
